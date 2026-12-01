@@ -1,0 +1,22 @@
+# Dark Knight Detective Bureau
+
+> Multi-page serverless detective agency & 3D forensic reconstruction interface operated from Wayne Tower Batcomputer, inspired by Batman: Arkham Knight.
+
+## Core Pages
+- [Gotham Overwatch (Home)](/): Real-time 3D Gotham City skyline, volumetric Bat-Signal, carbon-weave 3D Bat-Emblem, Detective Vision mode, and direct-answer FAQ.
+- [Investigative Divisions](/divisions): Four tactical protocols covering 3D ballistic forensics, Oracle cyber-infiltration, zero-lethal missing persons extraction, and Arkham behavioral/toxin profiling.
+- [3D Forensic Holo-Lab](/forensics): Interactive Three.js crime scene reconstructor with 3D evidence inspection, GLSL holographic scanline shaders, and timeline scrubbing.
+- [Gotham City Tactical Radar](/radar): 3D holographic Gotham terrain and 5-sector live threat surveillance across Bleake Island, Miagani Island, Founders' Island, Gotham Narrows, and Ace Chemicals.
+- [Operative Network](/operatives): Encrypted tactical dossiers for Batman, Oracle (Barbara Gordon), Penny-One (Alfred Pennyworth), and Lucius Fox.
+- [Bat-Signal Dispatch & Vault](/signal): 100% client-side encrypted case submission stored locally in browser storage with downloadable JSON dossiers.
+
+## Active Case Dossiers
+- [Case GTH-409-AK: Ace Chemicals Aerosol Dispersion](/cases/case-409)
+- [Case GTH-512-BR: Miagani Rooftop Ballistic Intercept](/cases/case-512)
+- [Case GTH-618-EN: Clocktower Relay Cipher Intrusion](/cases/case-618)
+- [Case GTH-704-AK: Founders' Island Militia Armor Breach](/cases/case-704)
+
+## Architecture & Privacy
+- Framework: Next.js App Router (Static Export / 100% Serverless)
+- 3D Engine: Three.js WebGL with InstancedMesh skyline optimization and custom GLSL volumetric/hologram shaders
+- Privacy: Zero server-side storage; all client case briefs persist exclusively in local browser storage.

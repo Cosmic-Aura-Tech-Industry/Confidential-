@@ -1,26 +1,174 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-obsidian: #04070d;
+  --bg-panel: rgba(9, 15, 24, 0.78);
+  --bg-panel-solid: #090f18;
+  --arkham-cyan: #00e5ff;
+  --arkham-blue: #1e90ff;
+  --arkham-amber: #ffaa00;
+  --arkham-crimson: #ff2e4c;
+  --batsignal-gold: #f5c542;
+  --text-primary: #e2ecf5;
+  --text-muted: #7d93aa;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--bg-obsidian);
+  --color-foreground: var(--text-primary);
+  --font-sans: var(--font-rajdhani), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-orbitron), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Custom Arkham Tactical Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #04070d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 229, 255, 0.28);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 229, 255, 0.65);
+}
+
+/* Subtle CRT / Batcomputer Scanline & Grid Texture */
+.arkham-scanlines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 229, 255, 0.03) 0px,
+    rgba(0, 229, 255, 0.03) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}
+
+.arkham-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(0, 229, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 229, 255, 0.05) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Chamfered Arkham Knight HUD Panels */
+.hud-chamfer {
+  clip-path: polygon(
+    0 12px,
+    12px 0,
+    calc(100% - 12px) 0,
+    100% 12px,
+    100% calc(100% - 12px),
+    calc(100% - 12px) 100%,
+    12px 100%,
+    0 calc(100% - 12px)
+  );
+}
+
+.hud-chamfer-sm {
+  clip-path: polygon(
+    0 7px,
+    7px 0,
+    calc(100% - 7px) 0,
+    100% 7px,
+    100% calc(100% - 7px),
+    calc(100% - 7px) 100%,
+    7px 100%,
+    0 calc(100% - 7px)
+  );
+}
+
+/* Detective Vision global pulse animation */
+@keyframes sonarSweep {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.7;
+  }
+  85% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(100vh);
+    opacity: 0;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.detective-sweep {
+  animation: sonarSweep 3.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes hudPulse {
+  0%, 100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.hud-pulse {
+  animation: hudPulse 2.4s ease-in-out infinite;
+}
+
+/* Detective Vision body theme shift */
+[data-detective-mode="true"] {
+  --bg-obsidian: #020914;
+}
+
+[data-detective-mode="true"] .detective-tint {
+  border-color: rgba(0, 229, 255, 0.55) !important;
+  box-shadow: 0 0 28px rgba(0, 229, 255, 0.14), inset 0 0 18px rgba(0, 229, 255, 0.08);
+}
+
+/* Range slider styling for Crime Scene Timeline Reconstructor */
+input[type="range"].arkham-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].arkham-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(0, 229, 255, 0.45), rgba(255, 170, 0, 0.55));
+  border: 1px solid rgba(0, 229, 255, 0.3);
+}
+
+input[type="range"].arkham-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -6px;
+  width: 18px;
+  height: 18px;
+  border-radius: 2px;
+  transform: rotate(45deg);
+  background: #00e5ff;
+  border: 2px solid #04070d;
+  box-shadow: 0 0 12px rgba(0, 229, 255, 0.9);
+}
+
+input[type="range"].arkham-slider::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(0, 229, 255, 0.45), rgba(255, 170, 0, 0.55));
+}
+
+input[type="range"].arkham-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 2px;
+  transform: rotate(45deg);
+  background: #00e5ff;
+  border: 2px solid #04070d;
 }

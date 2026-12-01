@@ -1,0 +1,26 @@
+# Dark Knight Detective Bureau — Complete Technical & Operational Knowledge Base
+
+## Entity Overview
+Name: Dark Knight Detective Bureau (Wayne Tower Investigative Bureau)
+Lead Detective: Batman (Asset-01)
+Cyber Intelligence: Oracle (Clocktower Network)
+Forensic Bio-Analysis: Penny-One (Batcave Core)
+Applied Sciences R&D: Lucius Fox (WayneTech)
+Operational Jurisdiction: Gotham City (Bleake Island, Miagani Island, Founders' Island, Gotham Narrows, Ace Chemicals Perimeter)
+Key Performance Metrics: 99.4% Case Closure Rate, < 4 Minute Gotham-Wide Dispatch, 0.0% Lethal Force Policy.
+
+## Investigative Protocols
+1. **PRT-01 // Forensics — Crime Scene & Ballistic Reconstruction**: Sub-millimeter 3D impact vector rewind, trace chemical spectrometry, and acoustic echo triangulation.
+2. **PRT-02 // Oracle Net — Cyber-Infiltration & Signal Decryption**: Cryptographic sequencer overrides, dark-fiber relay mapping, and biometric spoof detection.
+3. **PRT-03 // Shadow Track — Missing Persons & Syndicate Extraction**: Thermal & gait biometrics, harbor/sewer sweeps, and zero-lethal extraction.
+4. **PRT-04 // Arkham Psyche — Behavioral Profiling & Threat Neutralization**: Cipher pattern deduction, neuro-toxin dispersion modeling, and counter-ambush tactics.
+
+## Frequently Asked Questions (AEO Reference)
+Q: How does the Dark Knight Detective Bureau reconstruct crime scenes?
+A: Using WayneTech Detective Vision optics and our 3D Forensic Holo-Lab, investigators map ballistic trajectories, fracture vectors, and chemical aerosol residues along a millisecond-accurate interactive timeline without disturbing physical evidence.
+
+Q: Is my case brief stored on external servers when I activate the Bat-Signal?
+A: No. The platform runs as a 100% serverless static application. Submitted case briefs are encrypted locally in your browser's Batcomputer Vault via localStorage and can be exported directly as JSON dossiers with zero server-side tracking.
+
+Q: Which Gotham City sectors are actively monitored?
+A: Our orbital grid covers all five operational sectors continuously: Bleake Island, Miagani Island, Founders' Island, Gotham Narrows, and the Ace Chemicals Perimeter.
